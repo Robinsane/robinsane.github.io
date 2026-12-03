@@ -77,3 +77,16 @@ lastmod: "2026-12-02"   # optional; defaults to build date in sitemap
 ## GitHub Pages setup (one-time)
 
 In the GitHub repo: Settings → Pages → Source → **GitHub Actions**.
+
+Under **Build and deployment**, the source must be **GitHub Actions** so the
+workflow publishes the generated `_site/index.html`. Check that both the `build`
+and `deploy` jobs succeed.
+
+The default site URL is https://robinsane.github.io/. No DNS record or `CNAME`
+file is needed for this default GitHub Pages address.
+
+If the homepage displays the repository README as HTML, Pages may be publishing
+the repository root instead of the workflow's generated site. Check the source
+setting above and rerun the deployment. Renaming `README.md` to `dev_readme.md`
+keeps development documentation separate, but does not fix the publishing source
+by itself.
