@@ -50,7 +50,7 @@ runs on a fresh runner, so the workflow does not create a `.venv`.
 1. Edit or create a `.md` file in `content/`
 2. YAML front matter controls title, description, slug, navigation placement
 3. Run `python build.py` locally to preview
-4. Push to `main` — GitHub Actions builds and deploys automatically
+4. Push to `master` — GitHub Actions builds and deploys automatically
 
 External HTTP(S) links in Markdown open in a new tab with `rel="noopener"`.
 Internal links and email links keep their default behavior. For raw HTML links,
