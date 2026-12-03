@@ -82,8 +82,49 @@ Under **Build and deployment**, the source must be **GitHub Actions** so the
 workflow publishes the generated `_site/index.html`. Check that both the `build`
 and `deploy` jobs succeed.
 
-The default site URL is https://robinsane.github.io/. No DNS record or `CNAME`
-file is needed for this default GitHub Pages address.
+### Connect wikker.be
+
+1. Open https://github.com/Robinsane/robinsane.github.io/settings/pages.
+2. Keep the publishing source set to **GitHub Actions**. Under **Custom domain**,
+   enter `wikker.be` and click **Save** before changing DNS.
+3. In the domain's DNS control panel, replace the existing apex (`@`) A record
+   with all four records below. Replace the existing `www` A/AAAA records with
+   the CNAME below. Some providers use a blank name instead of `@`.
+
+   | Type | Name | Value |
+   | --- | --- | --- |
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | CNAME | www | robinsane.github.io |
+
+4. Remove the old apex AAAA record pointing to `2a06:2ec0:1::ffed` (and any
+   other apex A/AAAA records pointing elsewhere). IPv6 is optional; to keep it,
+   replace the apex AAAA records with these four GitHub Pages addresses:
+   `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, and
+   `2606:50c0:8003::153`.
+5. Preserve the domain's MX and email-related TXT records. These website changes
+   do not require changing nameservers or email settings.
+6. Wait for the DNS check and certificate provisioning in GitHub Pages settings,
+   then enable **Enforce HTTPS**. DNS propagation and HTTPS availability can take
+   up to 24 hours. Test both https://wikker.be/ and https://www.wikker.be/;
+   the latter should redirect to the former.
+
+The builder already uses `https://wikker.be` for canonical URLs, the sitemap,
+and robots.txt. It also emits `_site/CNAME`, but GitHub ignores that file for
+Actions deployments: the **Custom domain** repository setting is required.
+
+Verify DNS in PowerShell:
+
+```powershell
+Resolve-DnsName wikker.be -Type A
+Resolve-DnsName wikker.be -Type AAAA
+Resolve-DnsName www.wikker.be -Type CNAME
+```
+
+GitHub's reference:
+[Managing a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
 If the homepage displays the repository README as HTML, Pages may be publishing
 the repository root instead of the workflow's generated site. Check the source
