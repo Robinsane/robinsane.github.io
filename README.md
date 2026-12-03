@@ -77,15 +77,3 @@ lastmod: "2026-12-02"   # optional; defaults to build date in sitemap
 ## GitHub Pages setup (one-time)
 
 In the GitHub repo: Settings → Pages → Source → **GitHub Actions**.
-
-## Contacts
-
-- Configuration requests: `config@wikker.be`
-- Support: `info@wikker.be`
-
-## Known placeholders (fill before publishing)
-
-- Actual Wikker sender address for the mailbox rule exception (§9 of requirements)
-- Privacy page: exact retention period for timing logs, and handling of unrecognised messages
-- Over ons: Robin's UGent AI qualification, if confirmed
-- Updates page: real content before adding to footer navigation
