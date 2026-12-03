@@ -67,7 +67,7 @@ Sluit mails van het Wikker-analyseadres uit: anders worden analyses telkens opni
 
 TODO - hier voorbeeld screenshot
 
-Er zijn veel mailproviders en mailprogramma's, elk met andere menu's. Daarom overlopen we ze hier niet allemaal. Zoek op Google naar **"redirect instellen" + de naam van uw provider of mailprogramma**, of vraag AI om u stap voor stap te helpen.
+Er zijn veel mailproviders en mailprogramma's, elk met andere menu's. Daarom overlopen we ze hier niet allemaal. Zoek op Google naar **"mail redirect instellen" + de naam van uw provider of mailprogramma**, of vraag AI om u stap voor stap te helpen.
 
 <!-- Hier komt een voorbeeldscreenshot van een omleidingsregel met beide ontvangers. -->
 
