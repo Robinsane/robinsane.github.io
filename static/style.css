@@ -1,0 +1,624 @@
+/* ============================================================
+   Wikker — stijlblad
+   Verander kleuren via de CSS-variabelen in :root.
+   ============================================================ */
+
+:root {
+  --color-bg:          #ffffff;
+  --color-surface:     #f4f6f8;
+  --color-border:      #d0d5dd;
+  --color-text:        #1a1a2e;
+  --color-text-muted:  #5a6475;
+  --color-accent:      #2563eb;
+  --color-accent-dark: #1d4ed8;
+  --color-accent-fg:   #ffffff;
+
+  --font-family:    system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-size-base: 1.125rem;
+  --line-height:    1.65;
+  --measure:        68ch;
+  --container-max:  900px;
+  --radius:         4px;
+
+  --space-xs:  0.25rem;
+  --space-sm:  0.5rem;
+  --space-md:  1rem;
+  --space-lg:  2rem;
+  --space-xl:  3rem;
+  --space-2xl: 5rem;
+}
+
+/* ---- Reset & base ---- */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---- Layout ---- */
+
+.container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-md);
+}
+
+/* ---- Skip link (toegankelijkheid) ---- */
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-accent);
+  color: var(--color-accent-fg);
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 9999;
+  border-radius: 0 0 var(--radius) 0;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ---- Focusstijl ---- */
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ---- Siteheader & navigatie ---- */
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  padding-block: var(--space-sm);
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.site-name {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-text);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-name:hover,
+.site-name:focus {
+  color: var(--color-accent);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+nav a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-accent);
+  padding-bottom: 1px;
+}
+
+/* ---- Knoppen ---- */
+
+.btn {
+  display: inline-block;
+  padding: 0.65em 1.4em;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.4;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-accent-fg);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--color-accent-dark);
+  color: var(--color-accent-fg);
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background: var(--color-accent);
+  color: var(--color-accent-fg);
+  text-decoration: none;
+}
+
+/* ---- Algemene paginaopmaak (proza) ---- */
+
+main {
+  padding-block: var(--space-xl);
+}
+
+main h1 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.25;
+  margin-bottom: var(--space-md);
+}
+
+main h2 {
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  line-height: 1.3;
+  margin-top: var(--space-xl);
+  margin-bottom: var(--space-sm);
+}
+
+main h3 {
+  font-size: 1.1rem;
+  line-height: 1.35;
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-xs);
+}
+
+main p {
+  margin-bottom: var(--space-md);
+  max-width: var(--measure);
+}
+
+main ul,
+main ol {
+  padding-left: var(--space-lg);
+  margin-bottom: var(--space-md);
+  max-width: var(--measure);
+}
+
+main li {
+  margin-bottom: var(--space-xs);
+}
+
+main a {
+  color: var(--color-accent);
+}
+
+main a:hover {
+  text-decoration: none;
+}
+
+main code {
+  font-family: ui-monospace, "Courier New", monospace;
+  background: var(--color-surface);
+  padding: 0.1em 0.35em;
+  border-radius: 2px;
+  font-size: 0.9em;
+  word-break: break-all;
+}
+
+main table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-block: var(--space-lg);
+  font-size: 0.95rem;
+}
+
+main th,
+main td {
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+main th {
+  background: var(--color-surface);
+  font-weight: 600;
+}
+
+/* ---- Homepage-secties ---- */
+
+.page-home main {
+  padding-block: 0;
+}
+
+/* Hero */
+.hero {
+  padding-block: var(--space-2xl);
+  text-align: center;
+  background: var(--color-bg);
+}
+
+.hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin-bottom: var(--space-md);
+  max-width: 20ch;
+}
+
+.hero .hero-sub {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 52ch;
+  margin-bottom: var(--space-md);
+}
+
+.hero .hero-free {
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-lg);
+  font-size: 1rem;
+}
+
+.hero .btn {
+  font-size: 1.1rem;
+  padding: 0.75em 1.75em;
+}
+
+/* Voordelen */
+.voordelen {
+  padding-block: var(--space-xl);
+  background: var(--color-surface);
+}
+
+.voordelen h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: var(--space-lg);
+}
+
+.voordelen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--space-lg);
+}
+
+.voordeel {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+}
+
+.voordeel h3 {
+  margin-top: 0;
+  margin-bottom: var(--space-sm);
+  font-size: 1rem;
+}
+
+.voordeel p {
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+/* Zo werkt het */
+.werking {
+  padding-block: var(--space-xl);
+}
+
+.werking h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: var(--space-lg);
+}
+
+.stappen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: var(--space-lg);
+  counter-reset: stappen;
+}
+
+.stap {
+  counter-increment: stappen;
+  padding: var(--space-lg);
+  padding-top: calc(var(--space-lg) + 1.75em);
+  border-top: 3px solid var(--color-accent);
+  position: relative;
+}
+
+.stap::before {
+  content: counter(stappen);
+  position: absolute;
+  top: var(--space-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.stap h3 {
+  margin-top: 0;
+  margin-bottom: var(--space-sm);
+  font-size: 1rem;
+}
+
+.stap p {
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+/* Gratis-sectie */
+.gratis-sectie {
+  padding-block: var(--space-xl);
+  background: var(--color-surface);
+}
+
+.gratis-sectie h2 {
+  margin-top: 0;
+}
+
+/* Afsluiting */
+.afsluiting {
+  padding-block: var(--space-xl);
+  text-align: center;
+}
+
+.afsluiting h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-md);
+}
+
+.afsluiting .btn-rij {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---- Aan de slag ---- */
+
+.page-aan-de-slag main {
+  padding-block: var(--space-xl);
+}
+
+.stap-blok {
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-surface);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.stap-blok h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.mailto-blok {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  margin-block: var(--space-lg);
+}
+
+.mailto-hint {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
+}
+
+.mailto-adres {
+  font-size: 0.95rem;
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
+}
+
+.voorbeeld-blok {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-md) var(--space-lg);
+  color: var(--color-text-muted);
+  font-style: italic;
+  margin-block: var(--space-md);
+  font-size: 0.95rem;
+}
+
+.voorbeeld-blok p {
+  color: inherit;
+  font-size: inherit;
+  margin-bottom: var(--space-xs);
+}
+
+.voorbeeld-blok p:last-child {
+  margin-bottom: 0;
+}
+
+.hulpverwijzing {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.hulpverwijzing a {
+  color: var(--color-accent);
+}
+
+/* ---- Veelgestelde vragen ---- */
+
+.page-faq .faq-lijst {
+  margin-top: var(--space-lg);
+}
+
+.page-faq details {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.page-faq details:first-of-type {
+  border-top: 1px solid var(--color-border);
+}
+
+.page-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding-block: var(--space-md);
+  padding-right: var(--space-lg);
+  position: relative;
+  list-style: none;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.page-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.page-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 400;
+  font-size: 1.2rem;
+  color: var(--color-accent);
+}
+
+.page-faq details[open] summary::after {
+  content: "\2212";
+}
+
+.page-faq details > :not(summary) {
+  padding-bottom: var(--space-md);
+}
+
+.page-faq details p,
+.page-faq details ul,
+.page-faq details ol {
+  margin-bottom: var(--space-sm);
+}
+
+/* ---- Sitefooter ---- */
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  padding-block: var(--space-lg);
+  margin-top: var(--space-2xl);
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+.site-footer nav a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.site-footer nav a:hover,
+.site-footer nav a:focus {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.footer-copy {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  max-width: none;
+}
+
+/* ---- 404-pagina ---- */
+
+.page-404 main {
+  text-align: center;
+  padding-block: var(--space-2xl);
+}
+
+.page-404 .btn-rij {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  justify-content: center;
+  margin-top: var(--space-lg);
+}
+
+/* ---- Responsief ---- */
+
+@media (max-width: 600px) {
+  :root {
+    --font-size-base: 1rem;
+    --space-2xl: 3rem;
+  }
+
+  .site-header .container {
+    gap: var(--space-sm);
+  }
+
+  .hero {
+    padding-block: var(--space-xl);
+  }
+
+  .afsluiting .btn-rij {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Voorkom horizontale overflow op kleine schermen */
+@media (max-width: 400px) {
+  main code {
+    word-break: break-all;
+  }
+
+  .stap-blok {
+    padding: var(--space-md);
+  }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  {{robots_meta}}
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="{{page_class}}">
+
+  <a class="skip-link" href="#main-content">Ga naar inhoud</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="site-name" href="/">Wikker</a>
+      <nav aria-label="Hoofdnavigatie">
+        {{nav}}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    {{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Voettekstnavigatie">
+        {{footer_links}}
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

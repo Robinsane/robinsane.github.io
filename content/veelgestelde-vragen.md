@@ -1,0 +1,109 @@
+---
+title: "Veelgestelde vragen — Wikker"
+description: "Antwoorden op de meest gestelde vragen over Wikker: hoe het werkt, hoe u een configuratie aanvraagt en wat de onderwerpvoorvoegsels betekenen."
+slug: "veelgestelde-vragen"
+page_class: "page-faq"
+in_nav: true
+nav_label: "Veelgestelde vragen"
+nav_order: 3
+in_footer: false
+noindex: false
+lastmod: "2026-12-03"
+---
+
+<div class="container" markdown="block">
+
+# Veelgestelde vragen
+
+<div class="faq-lijst" markdown="block">
+
+<details markdown="block">
+<summary>Voor wie is Wikker bedoeld?</summary>
+
+Wikker is bedoeld voor Vlaamse KMO's en VZW's die meer structuur willen in hun mailbox en sneller de juiste personen bij mails willen betrekken. Technische kennis is niet nodig om aan de slag te gaan.
+
+</details>
+
+<details markdown="block">
+<summary>Is Wikker echt gratis? Blijft mailboxen aansluiten gratis?</summary>
+
+Ja. Iedereen kan een mailbox aansluiten op Wikker zonder kosten. We willen dit ook zeer graag permanent zo houden.
+
+</details>
+
+<details markdown="block">
+<summary>Hoe vraag ik een configuratie aan?</summary>
+
+Stuur een e-mail naar [config@wikker.be](mailto:config@wikker.be) met een beschrijving van uw organisatie, uw mailboxadres, de soorten mails die binnenkomen en wie welke mails moet ontvangen. Wikker stelt de configuratie op maat in en bevestigt wanneer uw mailbox klaar is. Op de pagina [Aan de slag](/aan-de-slag/) kunt u verder.
+
+</details>
+
+<details markdown="block">
+<summary>Werkt het met mijn e-mailprovider?</summary>
+
+Zolang uw provider redirecten van e-mails aanbiedt, zal het werken. Indien niet aangeboden, kan dit ook in sommige mail programma's (e.g. Outlook) geconfigureerd worden. Het nadeel hiervan is wel mogelijks dat het redirecten enkel gebeurt wanneer deze mail client open staat.
+
+</details>
+
+
+<details markdown="block">
+<summary>Ontvangt de oorspronkelijke afzender de analyse?</summary>
+
+Nee. De analyse gaat uitsluitend naar uw eigen mailbox en personen die u als mogelijke verantwoordelijken heeft opgegeven. De persoon die de mail oorspronkelijk stuurde, ontvangt niets van Wikker.
+
+</details>
+
+<details markdown="block">
+<summary>Hoe beschermt Wikker onze e-mails en welke gegevens worden bewaard?</summary>
+
+We bewaren geen mailinhoud na de verwerking. Lees meer over de verwerking en bewaring van uw gegevens op onze [privacypagina](/privacy/).
+
+</details>
+
+<details markdown="block">
+<summary>Wat betekenen de onderwerpvoorvoegsels?</summary>
+
+Wikker voegt een voorvoegsel toe aan de onderwerpregel van het antwoord. Zo herkent u snel welke mails al verwerkt zijn en wat de uitkomst was.
+
+| Voorvoegsel | Betekenis |
+| --- | --- |
+| `[Wikt]` | Verantwoordelijke personen zijn in CC op de hoogte gebracht. |
+| `[Todo]` | De mail moet nog worden doorgestuurd, verwerkt of verwijderd. |
+| `[Spam?]` | Vermoedelijk spam. |
+| `[Phish?]` | Vermoedelijk phishing. |
+
+De herkenbare voorvoegsels helpen om eerst de gewone mails af te handelen en vermoedelijke spam of phishing apart en later te beoordelen. `[Spam?]` en `[Phish?]` zijn vermoedens, geen zekerheden.
+
+</details>
+
+<details markdown="block">
+<summary>Waarom duurt een analyse soms langer?</summary>
+
+Bij veel mails is het mogelijk dat er een wachtrij ontstaat. Bij drukte kan de verwerking dus langer duren. Wikker doet zijn best om de gemiddelde verwerkingstijd zo kort mogelijk te houden, maar er zijn geen garanties over verwerkingssnelheid of beschikbaarheid.
+
+</details>
+
+<details markdown="block">
+<summary>Wat kan ik controleren als er geen analyse aankomt?</summary>
+
+Controleer het volgende:
+
+- Is uw registratie/configuratie door ons bevestigd?
+- Is de omleidingsregel ingeschakeld met het correcte Wikker-ontvangstadres?
+- Heeft u uw spamfolder gecheckt?
+- Blokkeert uw organisatie extern doorsturen?
+
+Komt u er niet uit, contacteer ons gerust via [info@wikker.be](mailto:info@wikker.be).
+
+</details>
+
+<details markdown="block">
+<summary>Hoe stop ik met Wikker?</summary>
+
+U schakelt simpelweg uw omleidingsregel bij uw e-mailprovider uit of verwijdert deze. Mails worden dan niet langer naar Wikker omgeleid. U bent zelf volledig in controle en kunt dit op elk moment doen.
+
+</details>
+
+</div>
+
+</div>
