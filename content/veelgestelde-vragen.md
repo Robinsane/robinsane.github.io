@@ -8,7 +8,7 @@ nav_label: "Veelgestelde vragen"
 nav_order: 3
 in_footer: false
 noindex: false
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 ---
 
 <div class="container" markdown="block">
@@ -20,14 +20,14 @@ lastmod: "2026-12-03"
 <details markdown="block">
 <summary>Voor wie is Wikker bedoeld?</summary>
 
-Wikker is bedoeld voor Vlaamse KMO's en VZW's die meer structuur willen in hun mailbox en sneller de juiste personen bij mails willen betrekken. Technische kennis is niet nodig om aan de slag te gaan.
+Wikker is bedoeld voor de algemene mailbox van Vlaamse KMO's en VZW's, zoals info@uwbedrijf.be, waar uiteenlopende mails samenkomen: van klantvragen tot bestellingen en sollicitaties. Zo krijgt u meer structuur en betrekt u sneller de juiste personen. Technische kennis is niet nodig om aan de slag te gaan.
 
 </details>
 
 <details markdown="block">
 <summary>Is Wikker echt gratis? Blijft mailboxen aansluiten gratis?</summary>
 
-Ja. Iedereen kan een mailbox aansluiten op Wikker zonder kosten. We willen dit ook zeer graag permanent zo houden.
+Ja. U kunt de algemene mailbox van uw organisatie aansluiten op Wikker zonder kosten. We willen dit ook zeer graag permanent zo houden.
 
 </details>
 

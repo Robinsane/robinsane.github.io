@@ -1,6 +1,6 @@
 ---
 title: "Wikker — Mailboxautomatisering voor uw KMO of VZW"
-description: "Wikker analyseert uw inkomende e-mails en brengt de juiste personen op de hoogte. Gratis en afgestemd op uw KMO of VZW."
+description: "Wikker analyseert e-mails van de algemene mailbox van uw KMO of VZW en brengt de juiste personen op de hoogte. Gratis en op maat."
 slug: ""
 page_class: "page-home"
 canonical_url: "https://wikker.be/"
@@ -9,7 +9,7 @@ nav_label: "Home"
 nav_order: 1
 in_footer: false
 noindex: false
-lastmod: "2026-12-02"
+lastmod: "2026-12-06"
 ---
 
 <section class="hero" markdown="block">
@@ -17,7 +17,7 @@ lastmod: "2026-12-02"
 
 # Minder mailwerk.
 
-<p class="hero-sub">Wikker analyseert inkomende e-mails van uw KMO en brengt de juiste personen op de hoogte.</p>
+<p class="hero-sub">Wikker analyseert e-mails van de algemene mailbox van uw KMO en brengt de juiste personen op de hoogte.</p>
 
 <p class="hero-free">Volledig gratis, voor altijd!</p>
 
@@ -95,7 +95,7 @@ U ontvangt elke mail terug met prefix en analyse. De verantwoordelijke personen 
 
 ## Gratis mailboxen aansluiten
 
-Iedereen kan een mailbox aansluiten op Wikker zonder kosten. Wikker doet zijn best om de gemiddelde verwerkingstijd zo kort mogelijk te houden.
+Iedereen kan een algemene mailbox van zijn/haar organisatie aansluiten op Wikker zonder kosten. Wikker doet zijn best om de gemiddelde verwerkingstijd zo kort mogelijk te houden.
 
 </div>
 </section>

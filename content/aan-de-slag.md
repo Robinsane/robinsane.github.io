@@ -1,6 +1,6 @@
 ---
 title: "Aan de slag — Wikker"
-description: "Sluit uw mailbox gratis aan op Wikker. Vraag een configuratie op maat aan en stel een eenvoudige omleiding in bij uw e-mailprovider."
+description: "Sluit uw algemene mailbox gratis aan op Wikker. Vraag een configuratie op maat aan en stel een eenvoudige omleiding in bij uw e-mailprovider."
 slug: "aan-de-slag"
 page_class: "page-aan-de-slag"
 in_nav: true
@@ -8,14 +8,14 @@ nav_label: "Aan de slag"
 nav_order: 2
 in_footer: false
 noindex: false
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 ---
 
 <div class="container" markdown="block">
 
 # Aan de slag
 
-Volg de drie stappen hieronder om uw mailbox te vergemakkelijken .
+Volg de drie stappen hieronder om de opvolging van mails in uw algemene mailbox te vergemakkelijken.
 
 <div class="stap-blok" markdown="block">
 
