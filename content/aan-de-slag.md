@@ -25,7 +25,7 @@ Stuur een e-mail naar `config@wikker.be` met een beschrijving van uw mailbox en 
 
 - De naam van uw organisatie, een korte beschrijving en het mailboxadres dat u wilt aansluiten.
 - De soorten mails die binnenkomen (bijvoorbeeld: bestellingen, klachten, sollicitaties, vragen van leveranciers).
-- Welke emaildressen welke soort mails moet opvolgen. Meerdere e-mails voor 1 soort mail is mogelijk
+- Welke emaildressen welke soort mails moet opvolgen. Meerdere e-mailadressen voor 1 soort mail is mogelijk
 - Eventuele aandachtspunten.
 
 Gebruik aub duidelijke beschrijvingen, zo zal uw configuratie het best werken.
