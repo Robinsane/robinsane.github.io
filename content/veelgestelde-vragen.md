@@ -118,6 +118,15 @@ Komt u er niet uit, contacteer ons gerust via [info@wikker.be](mailto:info@wikke
 </details>
 
 <details markdown="block">
+<summary>Waarom heeft de beste optie een kans van minder dan 50%?</summary>
+
+Wanneer er meerdere opties zijn, wordt de totale 100% over alle mogelijkheden verdeeld. De best passende optie kan daardoor bijvoorbeeld 45% krijgen, terwijl de tweede optie slechts 10% krijgt en de rest over de overige opties verdeeld is. Die eerste optie heeft dan nog steeds duidelijk de hoogste score.
+
+Lees deze percentages vooral als een indicatie van hoe goed de opties bij de mail passen, en niet als een exacte kans dat een keuze juist is.
+
+</details>
+
+<details markdown="block">
 <summary>Hoe stop ik met Wikker?</summary>
 
 U schakelt simpelweg uw doorstuurregel bij uw e-mailprovider uit of verwijdert deze. Mails worden dan niet langer naar Wikker doorgestuurd. U bent zelf volledig in controle en kunt dit op elk moment doen.
