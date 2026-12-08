@@ -50,7 +50,7 @@ Wikker wordt geconfigureert volgens uw specifieke noden: wat zijn belangrijke ma
 
 ### Rust in uw inbox.
 
-Zie in één oogopslag welke mails al zijn toegewezen, welke nog opvolging vragen en welke mogelijk spam of phishing zijn.
+Zie in één oogopslag welke mails reeds zijn toegewezen, welke nog opvolging vragen en welke mogelijk spam of phishing zijn.
 
 </div>
 </div>
@@ -75,14 +75,14 @@ U legt eenmalig in gewone woorden uit welke soorten mails binnenkomen en wie daa
 
 ### Sluit uw mailbox aan
 
-Na bevestiging stelt u een doorstuurregel in bij uw e-mailprovider. Mails gaan automatisch ook naar Wikker voor analyse en routering.
+Na bevestiging stelt u een doorstuurregel in bij uw e-mailprovider. U behoudt volledige controle en kunt dit doorsturen op elk moment zelf stopzetten.
 
 </div>
 <div class="stap" markdown="block">
 
 ### Ontvang de analyses
 
-U ontvangt een reply op elke mail met prefix en analyse. De verantwoordelijke personen staan in CC en kunnen meteen opvolgen.
+U ontvangt een reply op elke mail (zelfde topic) met prefix en analyse. De verantwoordelijke personen staan in CC en kunnen meteen opvolgen.
 
 </div>
 </div>
