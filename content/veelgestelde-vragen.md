@@ -60,6 +60,13 @@ Het antwoord van Wikker komt mooi bovenaan in dezelfde conversatie als de origin
 </details>
 
 <details markdown="block">
+<summary>Waarom zit de originele mail in bijlage?</summary>
+
+De originele mail zit in de bijlage zodat de toegewezen persoon die kan gebruiken om rechtstreeks op de originele mail te antwoorden.
+
+</details>
+
+<details markdown="block">
 <summary>Ontvangt de oorspronkelijke afzender de analyse?</summary>
 
 Nee. De analyse gaat uitsluitend naar uw eigen mailbox en personen die u als mogelijke verantwoordelijken heeft opgegeven. De persoon die de mail oorspronkelijk stuurde, ontvangt niets van Wikker.
