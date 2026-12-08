@@ -9,7 +9,7 @@ nav_label: "Home"
 nav_order: 1
 in_footer: false
 noindex: false
-lastmod: "2026-12-06"
+lastmod: "2026-12-08"
 ---
 
 <section class="hero" markdown="block">
@@ -75,7 +75,7 @@ U legt eenmalig in gewone woorden uit welke soorten mails binnenkomen en wie daa
 
 ### Sluit uw mailbox aan
 
-Na bevestiging stelt u een extra redirect in bij uw e-mailprovider. Mails gaan automatisch ook naar Wikker voor analyse en routering.
+Na bevestiging stelt u een doorstuurregel in bij uw e-mailprovider. Mails gaan automatisch ook naar Wikker voor analyse en routering.
 
 </div>
 <div class="stap" markdown="block">
@@ -86,6 +86,12 @@ U ontvangt elke mail terug met prefix en analyse. De verantwoordelijke personen 
 
 </div>
 </div>
+
+Het antwoord van Wikker verschijnt bovenaan in dezelfde conversatie als de originele mail. In uw inbox herkent u de verwerkte conversatie aan het voorvoegsel in het onderwerp, zoals **[Wikt]** hieronder.
+
+![Een conversatie in de inbox met het antwoord van Wikker bovenaan en het onderwerp [Wikt] Betaling.](/static/images/Wikker_inbox_conversation.jpg)
+
+Bekijk ook [hoe het antwoord van Wikker eruitziet bij de veelgestelde vragen](/veelgestelde-vragen/).
 
 </div>
 </section>

@@ -1,6 +1,6 @@
 ---
 title: "Aan de slag — Wikker"
-description: "Sluit uw algemene mailbox gratis aan op Wikker. Vraag een configuratie op maat aan en stel een eenvoudige omleiding in bij uw e-mailprovider."
+description: "Sluit uw algemene mailbox gratis aan op Wikker. Vraag een configuratie op maat aan en stel een eenvoudige doorstuurregel in bij uw e-mailprovider."
 slug: "aan-de-slag"
 page_class: "page-aan-de-slag"
 in_nav: true
@@ -8,7 +8,7 @@ nav_label: "Aan de slag"
 nav_order: 2
 in_footer: false
 noindex: false
-lastmod: "2026-12-06"
+lastmod: "2026-12-08"
 ---
 
 <div class="container" markdown="block">
@@ -51,25 +51,19 @@ Op basis van uw omschrijving stellen wij een Wikker-configuratie voor u in. Zodr
 
 <div class="stap-blok" markdown="block">
 
-## Stap 3 — Stel een omleiding in
+## Stap 3 — Stel een doorstuurregel in
 
-Laat inkomende mails automatisch omleiden naar Wikker. Stel deze **omleiding (redirect)** liefst in via de website van uw mailprovider (webmail). Zo gaan mails meteen naar Wikker, ook als Outlook gesloten is. Alternatief kunt u dit ook in Outlook instellen, maar dan moet Outlook mogelijk openstaan.
+Laat inkomende mails automatisch doorsturen naar Wikker. Stel deze **doorstuurregel (forward rule)** liefst in via de website van uw mailprovider (webmail). Zo gaan mails meteen naar Wikker, ook als uw mailprogramma gesloten is. Alternatief kunt u dit ook in een mailprogramma zoals Outlook instellen, maar dan moet dat mogelijk openstaan.
 
-Stel de omleiding in naar **deze twee adressen**:
+Stel de doorstuurregel in naar **het Wikker-e-mailadres uit uw bevestigingsmail**. Bewaar de originele mails ook in uw eigen mailbox.
 
-1. **Uw eigen mailboxadres**, zodat u de originele mail blijft ontvangen.
-2. **Het Wikker-e-mailadres** uit uw bevestigingsmail, voor de analyse.
+U vindt dit meestal onder **Instellingen > Regels (Rules)** of **Filters**. Maak een regel voor alle inkomende mails en kies **Doorsturen naar (Forward to)**.
 
-U vindt dit meestal onder **Instellingen > Regels (Rules)** of **Filters**. Maak een regel voor inkomende mails en kies **Omleiden naar (Redirect)**.
+Hieronder ziet u een voorbeeld in **Outlook.com**, de webversie van Outlook die ook voor live.be-adressen wordt gebruikt. De regel heeft als voorwaarde **Toepassen op alle berichten** en als actie **Doorsturen naar**. Vul daar het Wikker-e-mailadres uit uw bevestigingsmail in, bevestig het adres als ontvanger en sla de regel op.
 
-TODO - check of het volgende nodig is:
-Sluit mails van het Wikker-analyseadres uit: anders worden analyses telkens opnieuw omgeleid. Dat adres staat ook in uw bevestigingsmail.
+![Voorbeeld van een doorstuurregel in Outlook.com: toepassen op alle berichten en doorsturen naar het Wikker-e-mailadres.](/static/images/mailprovider_forward_configuratie_voorbeeld.jpg)
 
-TODO - hier voorbeeld screenshot
-
-Er zijn veel mailproviders en mailprogramma's, elk met andere menu's. Daarom overlopen we ze hier niet allemaal. Zoek op Google naar **"mail redirect instellen" + de naam van uw provider of mailprogramma**, of vraag AI om u stap voor stap te helpen.
-
-<!-- Hier komt een voorbeeldscreenshot van een omleidingsregel met beide ontvangers. -->
+Er zijn veel mailproviders en mailprogramma's, elk met andere menu's. Daarom overlopen we ze hier niet allemaal. Zoek op Google naar **"mail doorsturen instellen" + de naam van uw provider of mailprogramma**, of vraag AI om u stap voor stap te helpen.
 
 Vanaf nu helpt Wikker u om inkomende mails automatisch bij de juiste personen te krijgen.
 
