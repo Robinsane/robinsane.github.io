@@ -36,7 +36,7 @@ lastmod: "2026-12-08"
 
 ### Onmiddelijk naar de juiste persoon.
 
-De aangewezen personen staan in CC van de analyse-reply.
+De aangewezen personen staan in CC van de analyse-reply (zelfde topic).
 
 </div>
 <div class="voordeel" markdown="block">
@@ -48,9 +48,9 @@ Wikker wordt geconfigureert volgens uw specifieke noden: wat zijn belangrijke ma
 </div>
 <div class="voordeel" markdown="block">
 
-### Structuur in uw inbox.
+### Rust in uw inbox.
 
-Herkenbare voorvoegsels in de onderwerpregel brengen structuur en maken opvolging efficiënter.
+Zie in één oogopslag welke mails al zijn toegewezen, welke nog opvolging vragen en welke mogelijk spam of phishing zijn.
 
 </div>
 </div>
@@ -82,7 +82,7 @@ Na bevestiging stelt u een doorstuurregel in bij uw e-mailprovider. Mails gaan a
 
 ### Ontvang de analyses
 
-U ontvangt elke mail terug met prefix en analyse. De verantwoordelijke personen staan in CC en kunnen meteen opvolgen.
+U ontvangt een reply op elke mail met prefix en analyse. De verantwoordelijke personen staan in CC en kunnen meteen opvolgen.
 
 </div>
 </div>
