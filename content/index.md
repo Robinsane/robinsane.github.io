@@ -87,12 +87,6 @@ U ontvangt elke mail terug met prefix en analyse. De verantwoordelijke personen 
 </div>
 </div>
 
-Het antwoord van Wikker verschijnt bovenaan in dezelfde conversatie als de originele mail. In uw inbox herkent u de verwerkte conversatie aan het voorvoegsel in het onderwerp, zoals **[Wikt]** hieronder.
-
-![Een conversatie in de inbox met het antwoord van Wikker bovenaan en het onderwerp [Wikt] Betaling.](/static/images/Wikker_inbox_conversation.jpg)
-
-Bekijk ook [hoe het antwoord van Wikker eruitziet bij de veelgestelde vragen](/veelgestelde-vragen/).
-
 </div>
 </section>
 

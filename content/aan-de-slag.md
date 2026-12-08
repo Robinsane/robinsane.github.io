@@ -55,15 +55,15 @@ Op basis van uw omschrijving stellen wij een Wikker-configuratie voor u in. Zodr
 
 Laat inkomende mails automatisch doorsturen naar Wikker. Stel deze **doorstuurregel (forward rule)** liefst in via de website van uw mailprovider (webmail). Zo gaan mails meteen naar Wikker, ook als uw mailprogramma gesloten is. Alternatief kunt u dit ook in een mailprogramma zoals Outlook instellen, maar dan moet dat mogelijk openstaan.
 
-Stel de doorstuurregel in naar **het Wikker-e-mailadres uit uw bevestigingsmail**. Bewaar de originele mails ook in uw eigen mailbox.
+Stel de doorstuurregel in naar **wikker@wikker.be**. Bewaar de originele mails ook in uw eigen mailbox.
 
 U vindt dit meestal onder **Instellingen > Regels (Rules)** of **Filters**. Maak een regel voor alle inkomende mails en kies **Doorsturen naar (Forward to)**.
 
-Hieronder ziet u een voorbeeld in **Outlook.com**, de webversie van Outlook die ook voor live.be-adressen wordt gebruikt. De regel heeft als voorwaarde **Toepassen op alle berichten** en als actie **Doorsturen naar**. Vul daar het Wikker-e-mailadres uit uw bevestigingsmail in, bevestig het adres als ontvanger en sla de regel op.
+Hieronder ziet u een voorbeeld in Outlook.com
 
 ![Voorbeeld van een doorstuurregel in Outlook.com: toepassen op alle berichten en doorsturen naar het Wikker-e-mailadres.](/static/images/mailprovider_forward_configuratie_voorbeeld.jpg)
 
-Er zijn veel mailproviders en mailprogramma's, elk met andere menu's. Daarom overlopen we ze hier niet allemaal. Zoek op Google naar **"mail doorsturen instellen" + de naam van uw provider of mailprogramma**, of vraag AI om u stap voor stap te helpen.
+Er zijn veel mailproviders en mailprogramma's, elk met andere menu's. Daarom overlopen we ze hier niet allemaal. Zoek op Google naar **"mail doorsturen instellen" + de naam van uw provider of mailprogramma**, of vraag AI om u hierbij te helpen.
 
 Vanaf nu helpt Wikker u om inkomende mails automatisch bij de juiste personen te krijgen.
 

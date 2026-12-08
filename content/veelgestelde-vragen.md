@@ -53,7 +53,9 @@ U ontvangt een antwoord met de analyse van uw mail: onder meer de toewijzing, he
 
 ![Voorbeeldantwoord van Wikker met onderwerp [Wikt] Betaling, de verantwoordelijke in CC en de analyse van de oorspronkelijke mail.](/static/images/voorbeeldmail.jpg)
 
-Het antwoord van Wikker komt mooi bovenaan in dezelfde conversatie als de originele mail. Een voorvoegsel zoals **[Wikt]** in het onderwerp maakt meteen duidelijk dat Wikker de mail heeft verwerkt.
+Het antwoord van Wikker komt mooi bovenaan in dezelfde conversatie als de originele mail. Een voorvoegsel zoals **[Wikt]** in het onderwerp maakt meteen duidelijk dat Wikker de mail heeft toegewezen.
+
+![Een conversatie in de inbox met het antwoord van Wikker bovenaan en het onderwerp [Wikt] Betaling.](/static/images/Wikker_inbox_conversation.jpg)
 
 </details>
 
