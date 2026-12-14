@@ -1,6 +1,6 @@
 ---
 title: "Wikker — Mailboxautomatisering voor uw KMO of VZW"
-description: "Wikker analyseert uw inkomende e-mails en brengt de juiste personen op de hoogte. Gratis en afgestemd op uw KMO of VZW."
+description: "Wikker analyseert e-mails van de algemene mailbox van uw KMO of VZW en brengt de juiste personen op de hoogte. Gratis en op maat."
 slug: ""
 page_class: "page-home"
 canonical_url: "https://wikker.be/"
@@ -9,7 +9,7 @@ nav_label: "Home"
 nav_order: 1
 in_footer: false
 noindex: false
-lastmod: "2026-12-02"
+lastmod: "2026-12-08"
 ---
 
 <section class="hero" markdown="block">
@@ -17,7 +17,7 @@ lastmod: "2026-12-02"
 
 # Minder mailwerk.
 
-<p class="hero-sub">Wikker analyseert inkomende e-mails van uw KMO en brengt de juiste personen op de hoogte.</p>
+<p class="hero-sub">Wikker analyseert e-mails van de algemene mailbox van uw KMO en brengt de juiste personen op de hoogte.</p>
 
 <p class="hero-free">Volledig gratis, voor altijd!</p>
 
@@ -36,7 +36,7 @@ lastmod: "2026-12-02"
 
 ### Onmiddelijk naar de juiste persoon.
 
-De aangewezen personen staan in CC van de analyse-reply.
+De aangewezen personen staan in CC van de analyse-reply (zelfde topic).
 
 </div>
 <div class="voordeel" markdown="block">
@@ -48,9 +48,9 @@ Wikker wordt geconfigureert volgens uw specifieke noden: wat zijn belangrijke ma
 </div>
 <div class="voordeel" markdown="block">
 
-### Structuur in uw inbox.
+### Rust in uw inbox.
 
-Herkenbare voorvoegsels in de onderwerpregel brengen structuur en maken opvolging efficiënter.
+Zie in één oogopslag welke mails reeds zijn toegewezen, welke nog opvolging vragen en welke mogelijk spam of phishing zijn.
 
 </div>
 </div>
@@ -75,14 +75,14 @@ U legt eenmalig in gewone woorden uit welke soorten mails binnenkomen en wie daa
 
 ### Sluit uw mailbox aan
 
-Na bevestiging stelt u een extra redirect in bij uw e-mailprovider. Mails gaan automatisch ook naar Wikker voor analyse en routering.
+Na bevestiging stelt u een doorstuurregel in bij uw e-mailprovider. U behoudt volledige controle en kunt dit doorsturen op elk moment zelf stopzetten.
 
 </div>
 <div class="stap" markdown="block">
 
 ### Ontvang de analyses
 
-U ontvangt elke mail terug met prefix en analyse. De verantwoordelijke personen staan in CC en kunnen meteen opvolgen.
+U ontvangt een reply op elke mail (zelfde topic) met prefix en analyse. De verantwoordelijke personen staan in CC en kunnen meteen opvolgen.
 
 </div>
 </div>
@@ -95,7 +95,7 @@ U ontvangt elke mail terug met prefix en analyse. De verantwoordelijke personen 
 
 ## Gratis mailboxen aansluiten
 
-Iedereen kan een mailbox aansluiten op Wikker zonder kosten. Wikker doet zijn best om de gemiddelde verwerkingstijd zo kort mogelijk te houden.
+Iedereen kan een algemene mailbox van zijn/haar organisatie aansluiten op Wikker zonder kosten. Wikker doet zijn best om de gemiddelde verwerkingstijd zo kort mogelijk te houden.
 
 </div>
 </section>
